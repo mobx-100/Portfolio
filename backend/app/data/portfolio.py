@@ -63,7 +63,7 @@ education = [
 
 experience = [
     {
-        "organization": "TechNova Solutions",
+        "organization": "olentra Solutions",
         "role": "Software Development Intern",
         "category": "Internship",
         "start_date": "May 2025",
