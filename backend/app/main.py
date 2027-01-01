@@ -9,7 +9,7 @@ app.add_middleware(
     CORSMiddleware,
     allow_origins=[
         "https://portfolio-f18l-git-main-mob100.vercel.app",
-        "https://portfolio-f181.vercel.app",
+        "https://portfolio-f18l.vercel.app",
         "https://portfolio-xi-nine-29.vercel.app",
         "http://localhost:3000",
         "http://127.0.0.1:3000",
