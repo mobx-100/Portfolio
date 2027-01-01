@@ -1,0 +1,37 @@
+.md-heading {
+  display: flex;
+  align-items: baseline;
+  gap: 12px;
+  color: var(--text-primary);
+  font-family: var(--font-sans);
+  font-weight: 400;
+  letter-spacing: -0.015em;
+}
+
+.md-heading--h2 {
+  font-size: 26px;
+  line-height: 1.25;
+}
+
+.md-heading--h3 {
+  gap: 10px;
+  font-size: 15px;
+  font-weight: 500;
+  line-height: 1.4;
+  letter-spacing: 0;
+}
+
+.md-heading__mark {
+  color: var(--text-faint);
+  font-family: var(--font-mono);
+  font-weight: 400;
+  letter-spacing: 0;
+}
+
+.md-heading--h2 .md-heading__mark {
+  font-size: 17px;
+}
+
+.md-heading--h3 .md-heading__mark {
+  font-size: 12px;
+}

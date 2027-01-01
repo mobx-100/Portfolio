@@ -55,9 +55,9 @@ education = [
         "degree": "B.Tech",
         "field": "Chemical Engineering and Technology",
         "start_date": "2024",
-        "end_date": None,
-        "grade": "8.97 CPI",
-        "location": "Varanasi, India"
+        "end_date": "2028",
+        "grade": "9.18 CPI",
+        "location": "Gurgaon, India"
     }
 ]
 
